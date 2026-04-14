@@ -1,0 +1,24 @@
+Package: sanonparaCI
+Title: Stochastic Approximation Based Nonparametric Confidence Intervals
+Version: 0.1.0
+Authors@R: c(
+    person("Yifan", "Jiang", email = "10235001438@stu.ecnu.edu.cn", role = c("aut", "cre")),
+    person("Cheng", "Xiong", role = "aut", comment = "Original method author"),
+    person("Jinfeng", "Xu", role = "aut", comment = "Original method author")
+  )
+Description: Implements the stochastic approximation based method for 
+    constructing nonparametric confidence intervals for quantiles 
+    as described in Xiong and Xu (2016).
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    stats
+Suggests:
+    testthat,
+    knitr,
+    rmarkdown,
+    ggplot2
+VignetteBuilder: knitr
