@@ -22,3 +22,5 @@ Suggests:
     rmarkdown,
     ggplot2
 VignetteBuilder: knitr
+URL: https://github.com/yifan543543-netizen/sanonparaCI
+BugReports: https://github.com/yifan543543-netizen/sanonparaCI/issues
